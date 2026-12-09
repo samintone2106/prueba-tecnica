@@ -105,6 +105,7 @@ Abrir index.html en el navegador o ejecutar el proyecto utilizando Live Server d
 
 🌐 Enlaces del proyecto
 Repositorio GitHub: (https://github.com/samintone2106/prueba-tecnica).
+Git pague: https://samintone2106.github.io/prueba-tecnica/
 ✍️ Autor
 
 Samuel Alexander Castaño Torres
